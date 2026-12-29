@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الخضر ✨ 1 جانفي 2027</title>
+  <style>
+    :root {
+      --bg-1: #09000d;
+      --bg-2: #1d0224;
+      --pink: #ff4da6;
+      --pink-soft: #ff99cc;
+      --rose: #ff1e7a;
+      --glass: rgba(24, 3, 31, 0.52);
+      --border: rgba(255, 115, 185, 0.35);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: radial-gradient(circle at 50% 25%, var(--bg-2), var(--bg-1) 72%);
+      color: #fff0f7;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      overflow: hidden;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      user-select: none;
+    }
+
+    canvas {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .intro {
+      position: fixed;
+      inset: 0;
+      z-index: 20;
+      background: radial-gradient(circle at center, #26032f, #07000a 75%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+      transition: opacity 0.7s ease, visibility 0.7s ease;
+    }
+
+    .intro.hide {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .intro-num {
+      font-size: clamp(4.5rem, 18vw, 8.5rem);
+      font-weight: 800;
+      color: #fff;
+      text-shadow: 0 0 25px var(--pink), 0 0 65px var(--rose);
+      animation: pop 0.9s ease infinite alternate;
+    }
+
+    .intro-text {
+      font-size: 1.05rem;
+      color: var(--pink-soft);
+      letter-spacing: 0.5px;
+    }
+
+    @keyframes pop {
+      from { transform: scale(0.92); opacity: 0.75; }
+      to { transform: scale(1.06); opacity: 1; }
+    }
+
+    .card {
+      position: relative;
+      z-index: 2;
+      width: min(92vw, 430px);
+      padding: 28px 22px 24px;
+      border-radius: 28px;
+      background: var(--glass);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      box-shadow:
+        0 0 40px rgba(255, 30, 122, 0.25),
+        inset 0 0 24px rgba(255, 153, 204, 0.08);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 77, 166, 0.16);
+      
